@@ -11,7 +11,7 @@ An alternative option is to follow the instructions that are given here.
 ### Lighttable IDE
 
 Lighttable provides a good workflow for developing clojure. You can for example use it to connect to a repl, open a browser tab to view what are site currently looks like or evaluate code inline.
-Running the application
+### Running the application
 
 To start the server simply type:                    
 
