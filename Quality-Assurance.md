@@ -2,7 +2,7 @@ For more extensive documentation for the tools, please visit the links provided 
 
 ### Project dependencies
 
-Lein-ancient is a plugin for checking a project for outdated dependencies. To take it into use put [lein-ancient "0.6.10"] into the :plugins vector of the :user profile. This can be done my editing the file ~/.lein/profiles.clj. If the file doesn't exist you can create it and add the following code:              
+[Lein-ancient](https://github.com/xsc/lein-ancient) is a plugin for checking a project for outdated dependencies. To take it into use put [lein-ancient "0.6.10"] into the :plugins vector of the :user profile. This can be done my editing the file ~/.lein/profiles.clj. If the file doesn't exist you can create it and add the following code:              
 
 `{:user {:plugins []`
         `:dependencies []}}`
@@ -27,7 +27,7 @@ The following tools should be used with your own discretion. While the tools des
 **Always check that nothing breaks and that tests pass after following suggestions provided by the linting tools.**
 #### Kibit
 
-Kibit is a static code analyzer that can be used to automatically search for patterns that can be writter in a more idiomatic way. Just like lein-ancient, we can start using it by modifying ~/.lein/profiles.clj. Add[lein-kibit "0.1.3"] to your :plugins vector in the :user profile. Then run:              
+[Kibit](https://github.com/jonase/kibit) is a static code analyzer that can be used to automatically search for patterns that can be writter in a more idiomatic way. Just like lein-ancient, we can start using it by modifying ~/.lein/profiles.clj. Add[lein-kibit "0.1.3"] to your :plugins vector in the :user profile. Then run:              
 
 `lein kibit`
 
@@ -37,14 +37,14 @@ Kibit is a static code analyzer that can be used to automatically search for pat
 
 However, the loaded code will not be executed.
 
-Eastwood is similar to Kibit in terms of functionality. It will examine the code inside the JVM. Once again we will need to add [jonase/eastwood "0.2.3"] into ~/.lein/profiles.clj just like we did with kibit. To run eastwood confined to :source-path:              
+[Eastwood](https://github.com/jonase/eastwood) is similar to Kibit in terms of functionality. It will examine the code inside the JVM. Once again we will need to add [jonase/eastwood "0.2.3"] into ~/.lein/profiles.clj just like we did with kibit. To run eastwood confined to :source-path:              
 
 `lein eastwood "{:namespaces [:source-paths]}"`
 
 For further use cases visit the link for a more comprehensive documentation.
 #### Bikeshed
 
-Bikeshed is not really a linting tool, but it will automatically check your code for badly formatted code and provide information about documentation coverage. Taken into use by modifying the :user profile just like the previous tools with [lein-bikeshed "0.4.1"].Running bikeshed is as easy as issuing the command:         
+[Bikeshed](https://github.com/dakrone/lein-bikeshed) is not really a linting tool, but it will automatically check your code for badly formatted code and provide information about documentation coverage. Taken into use by modifying the :user profile just like the previous tools with [lein-bikeshed "0.4.1"].Running bikeshed is as easy as issuing the command:         
 
 `lein bikeshed`
 
@@ -52,7 +52,7 @@ Bikeshed is not really a linting tool, but it will automatically check your code
 
 **Warning: slamhound makes changes to your .clj files. Make sure you have a way to rollback unwanted changes.**
 
-Slamhound can be used to automatically manage namespaces. Missing namespaces can be imported and stale ones removed by the plugin. Unlike the other plugins, [slamhound "1.5.5"] is added to the :dependencies of your :user profile in ~/.lein/profiles.clj. Slamhound plugin is run by:  
+[Slamhound](https://github.com/technomancy/slamhound) can be used to automatically manage namespaces. Missing namespaces can be imported and stale ones removed by the plugin. Unlike the other plugins, [slamhound "1.5.5"] is added to the :dependencies of your :user profile in ~/.lein/profiles.clj. Slamhound plugin is run by:  
 
 `lein run -m slam.hound src/my/namespace.clj`
 
@@ -67,6 +67,6 @@ Now we can run the plugin with:
 Running on a directory will do the same for all .clj files inside it.
 ### Test coverage
 
-Cloverage is a yet another plugin you can use in your workflow. Cloverage will output how much of your code is being covered by the test suite. Add [lein-cloverage "1.0.9"] to :user profile in ~/.lein/profiles.clj. Run the tool with:     
+[cloverage](https://github.com/cloverage/cloverage) is a yet another plugin you can use in your workflow. Cloverage will output how much of your code is being covered by the test suite. Add [lein-cloverage "1.0.9"] to :user profile in ~/.lein/profiles.clj. Run the tool with:     
 
 ` lein cloverage`
