@@ -1,3 +1,5 @@
+For more extensive documentation for the tools, please visit the links provided below. 
+
 ### Project dependencies
 
 Lein-ancient is a plugin for checking a project for outdated dependencies. To take it into use put [lein-ancient "0.6.10"] into the :plugins vector of the :user profile. This can be done my editing the file ~/.lein/profiles.clj. If the file doesn't exist you can create it and add the following code:              
