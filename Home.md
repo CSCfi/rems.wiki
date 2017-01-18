@@ -2,4 +2,4 @@ Welcome to the rems wiki!
 
 Section labeled as [Environment Setup](https://github.com/CSC-IT-Center-for-Science/rems/wiki/Environment-Setup) explains the steps necessary to put up your project environment and run the service.
 
-Qualitycheck page contains information about how to ensure that the contributions to this project maintain a certain level of quality to them.
+Quality Assurance page contains information about how to ensure that the contributions to this project maintain a certain level of quality to them.
