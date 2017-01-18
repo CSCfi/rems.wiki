@@ -1,16 +1,16 @@
 ### Installing JDK (1.8+)
 
-Rems is written with clojure which runs on the JVM. If you don't already have the required JDK 8 installed on your machine, openjdk can be downloaded from here.
+Rems is written with clojure which runs on the JVM. If you don't already have the required JDK 8 installed on your machine, openjdk can be downloaded from [here](http://www.azul.com/downloads/zulu/).
 ### Leiningen (v. 2.+)
 
-Leiningen can be installed through your system's package manager provided that it doesn't contain an outdated version. With mac the installation process is easily done with homebrew:     
+Leiningen can be installed through your system's package manager provided that it doesn't contain an outdated version. With mac the installation process is easily done with [homebrew](http://brew.sh/):     
 
 `brew install leiningen`
 
 An alternative option is to follow the instructions that are given here.
 ### Lighttable IDE
 
-Lighttable provides a good workflow for developing clojure. You can for example use it to connect to a repl, open a browser tab to view what are site currently looks like or evaluate code inline.
+[Lighttable](http://lighttable.com/) provides a good workflow for developing clojure. You can for example use it to connect to a repl, open a browser tab to view what are site currently looks like or evaluate code inline.
 ### Running the application
 
 To start the server simply type:                    
