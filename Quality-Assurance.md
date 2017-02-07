@@ -65,6 +65,17 @@ Now we can run the plugin with:
 ` lein slamhound src/my/namespace.clj`
 
 Running on a directory will do the same for all .clj files inside it.
+
+### Acceptance Tests
+
+Rems has support for automatically running tests on a browser with the help of cucumber and selenium. However, before running the tests make sure you have geckodriver for firefox installed on you machine, because otherwise the tests won't run. If you are on Mac and have homebrew installed it is as easy as:          
+
+`brew install geckodriver`
+
+In case you want to use chrome for testing, you need to change settings at browser.clj accordingly and also make sure you have the appropriate google webdriver installed on your machine. After this, given that you have the application server up and running, the tests can be launched with:
+
+`lein cucumber`
+
 ### Test coverage
 
 [cloverage](https://github.com/cloverage/cloverage) is a yet another plugin you can use in your workflow. Cloverage will output how much of your code is being covered by the test suite. Add [lein-cloverage "1.0.9"] to :user profile in ~/.lein/profiles.clj. Run the tool with:     
