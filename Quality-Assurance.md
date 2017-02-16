@@ -68,13 +68,11 @@ Running on a directory will do the same for all .clj files inside it.
 
 ### Acceptance Tests
 
-Rems has support for automatically running tests on a browser with the help of cucumber and selenium. However, before running the tests make sure you have geckodriver for firefox installed on you machine, because otherwise the tests won't run. If you are on Mac and have homebrew installed it is as easy as:          
+Rems has support for automatically running tests on a browser with the help of selenium. However, before running the tests make sure you have geckodriver for firefox installed on you machine, because otherwise the tests won't run. If you are on Mac and have homebrew installed it is as easy as:          
 
 `brew install geckodriver`
 
 In case you want to use chrome for testing, you need to change settings at browser.clj accordingly and also make sure you have the appropriate google webdriver installed on your machine. After this, given that you have the application server up and running, the tests can be launched with:
-
-`lein cucumber`
 
 ### Test coverage
 
