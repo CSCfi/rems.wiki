@@ -72,7 +72,7 @@ Rems has support for automatically running tests on a browser with the help of s
 
 `brew install geckodriver`
 
-In case you want to use chrome for testing, you need to change settings at browser.clj accordingly and also make sure you have the appropriate google webdriver installed on your machine. After this, given that you have the application server up and running, the tests can be launched with:
+In case you want to use chrome for testing, you need to change settings at browser.clj accordingly and also make sure you have the appropriate google webdriver installed on your machine. Selenium tests are run as a part of 'lein test' command.
 
 ### Test coverage
 
