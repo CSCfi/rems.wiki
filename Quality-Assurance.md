@@ -78,4 +78,4 @@ In case you want to use chrome for testing, you need to change settings at brows
 
 [cloverage](https://github.com/cloverage/cloverage) is a yet another plugin you can use in your workflow. Cloverage will output how much of your code is being covered by the test suite. Add [lein-cloverage "1.0.9"] to :user profile in ~/.lein/profiles.clj. Run the tool with:     
 
-` lein cloverage`
+` lein with-profile test cloverage`
