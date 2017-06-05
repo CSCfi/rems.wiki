@@ -7,7 +7,12 @@ Leiningen can be installed through your system's package manager provided that i
 
 `brew install leiningen`
 
-An alternative option is to follow the instructions that are given here.
+An alternative option is to issue the following commands:
+`sudo env LEIN_ROOT=true curl -L -o /usr/local/bin/lein https://raw.githubusercontent.com/technomancy/leiningen/2.6.1/bin/lein`
+`sudo chmod u+x /usr/local/bin/lein`
+`sudo chown <user_name> /usr/local/bin/lein`
+`lein self-install`
+
 ### Lighttable IDE
 
 [Lighttable](http://lighttable.com/) provides a good workflow for developing clojure. You can for example use it to connect to a repl, open a browser tab to view what are site currently looks like or evaluate code inline.
