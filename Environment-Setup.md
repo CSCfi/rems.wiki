@@ -8,10 +8,13 @@ Leiningen can be installed through your system's package manager provided that i
 `brew install leiningen`
 
 An alternative option is to issue the following commands:
-`sudo env LEIN_ROOT=true curl -L -o /usr/local/bin/lein https://raw.githubusercontent.com/technomancy/leiningen/2.6.1/bin/lein`
-`sudo chmod u+x /usr/local/bin/lein`
-`sudo chown <user_name> /usr/local/bin/lein`
-`lein self-install`
+```
+sudo env LEIN_ROOT=true curl -L -o /usr/local/bin/lein https://raw.githubusercontent.com/technomancy/leiningen/2.6.1/bin/lein
+sudo chmod u+x /usr/local/bin/lein
+sudo chown <user_name> /usr/local/bin/lein
+lein self-install
+```
+In case of problems more information is available at https://leiningen.org/.
 
 ### Lighttable IDE
 
@@ -44,9 +47,10 @@ When we run our application with lein run, a nRepl server will also be started b
 `lein repl :connect localhost:7000`
 
 We can now run our applications functions, but we must first load the namespace the functions are accociated to. Let's say we a have file in <project-name>/src/<application-name>/routes/home.clj that has a function called about-page that we want to call. First we will load the namespace:  
-
-`(load "<application-name>/routes/home")`
-`(in-ns '<application-name>.routes.home)`
+```
+(load "<application-name>/routes/home")
+(in-ns '<application-name>.routes.home)
+```
 
 Notice how we omit the filename extension and that the slash symbol is replaced by a dot in the in-ns function. Don't forget the ' symbol while calling in-ns. Now we can call about-page function.  
 
