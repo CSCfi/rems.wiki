@@ -16,9 +16,6 @@ lein self-install
 ```
 In case of problems more information is available at https://leiningen.org/.
 
-### Lighttable IDE
-
-[Lighttable](http://lighttable.com/) provides a good workflow for developing clojure. You can for example use it to connect to a repl, open a browser tab to view what are site currently looks like or evaluate code inline.
 ### Running the application
 
 To start the server simply type:                    
