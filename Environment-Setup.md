@@ -16,23 +16,6 @@ lein self-install
 ```
 In case of problems more information is available at https://leiningen.org/.
 
-### Running the application
-
-To start the server simply type:                    
-
-`lein run`
-
-By default the server will be started to port 3000. If you wish to change this, you can run the command by giving it an alternative port by passing it parameters:                    
-
-`lein run -p 8080`
-
-### Running tests
-
-It is possible to run the test set once by running lein test in the command line. You can also run tests continuously whenever a change is detected in a namespace by running:                    
-
-`lein test-refresh`
-
-This makes testing new versions of dependencies and code changes a less anxious experience as you can see whether the tests pass immediately.
 ### REPL
 
 REPL is an acronym that stands for read-eval-print loop. Basically this means that it is an interactive command line environment where clojure code can be executed. REPL is an essential part of clojure development since code can be tested, debugged etc. in this environment. To launch a repl issue the command:  
